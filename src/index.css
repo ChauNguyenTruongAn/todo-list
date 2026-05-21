@@ -3,18 +3,18 @@
 
 :root {
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  
+
   /* Color Palette - Elegant Bright Light Mode */
   --bg-app: #ffffff;
   --bg-sidebar: #f8fafc;
   --bg-card: #ffffff;
   --bg-card-hover: #f1f5f9;
   --border-color: rgba(0, 0, 0, 0.06);
-  
+
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --text-muted: #94a3b8;
-  
+
   /* Priority Colors */
   --prio-low: #3b82f6;
   --prio-low-bg: rgba(59, 130, 246, 0.06);
@@ -22,7 +22,7 @@
   --prio-medium-bg: rgba(245, 158, 11, 0.06);
   --prio-high: #ef4444;
   --prio-high-bg: rgba(239, 68, 68, 0.06);
-  
+
   /* Column Backgrounds */
   --bg-col-todo: #f5f6fa;
   --bg-col-doing: #fffdf5;
@@ -31,16 +31,16 @@
   --accent-blue: #3b82f6;
   --accent-green: #10b981;
   --accent-purple: #8b5cf6;
-  
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
-  
+
   --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
   --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.04);
-  
+
   --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -61,7 +61,10 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-input, select, textarea, button {
+input,
+select,
+textarea,
+button {
   font-family: var(--font-sans);
 }
 
@@ -70,13 +73,16 @@ input, select, textarea, button {
   width: 6px;
   height: 6px;
 }
+
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
 ::-webkit-scrollbar-thumb {
   background: rgba(0, 0, 0, 0.1);
   border-radius: 10px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(0, 0, 0, 0.2);
 }
@@ -474,9 +480,17 @@ input, select, textarea, button {
   transition: var(--transition-smooth);
 }
 
-.column-todo { background-color: var(--bg-col-todo); }
-.column-doing { background-color: var(--bg-col-doing); }
-.column-done { background-color: var(--bg-col-done); }
+.column-todo {
+  background-color: var(--bg-col-todo);
+}
+
+.column-doing {
+  background-color: var(--bg-col-doing);
+}
+
+.column-done {
+  background-color: var(--bg-col-done);
+}
 
 .column-header {
   display: flex;
@@ -577,9 +591,17 @@ input, select, textarea, button {
   margin-top: 4px;
 }
 
-.badge-low { background-color: var(--prio-low); }
-.badge-medium { background-color: var(--prio-medium); }
-.badge-high { background-color: var(--prio-high); }
+.badge-low {
+  background-color: var(--prio-low);
+}
+
+.badge-medium {
+  background-color: var(--prio-medium);
+}
+
+.badge-high {
+  background-color: var(--prio-high);
+}
 
 .item-content {
   font-size: 13px;
@@ -651,9 +673,17 @@ input, select, textarea, button {
 }
 
 /* Priority Card Left Borders */
-.todo-item.prio-low { border-left: 3px solid var(--prio-low); }
-.todo-item.prio-medium { border-left: 3px solid var(--prio-medium); }
-.todo-item.prio-high { border-left: 3px solid var(--prio-high); }
+.todo-item.prio-low {
+  border-left: 3px solid var(--prio-low);
+}
+
+.todo-item.prio-medium {
+  border-left: 3px solid var(--prio-medium);
+}
+
+.todo-item.prio-high {
+  border-left: 3px solid var(--prio-high);
+}
 
 /* --- DRAWER SYSTEM --- */
 .drawer-overlay {
@@ -683,13 +713,23 @@ input, select, textarea, button {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes slideIn {
-  from { transform: translateX(100%); }
-  to { transform: translateX(0); }
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
 }
 
 .drawer-header {
@@ -755,22 +795,27 @@ input, select, textarea, button {
   color: var(--text-secondary);
 }
 
-.input-drawer, .select-drawer, .textarea-drawer {
+.input-drawer,
+.select-drawer,
+.textarea-drawer {
   background: #ffffff;
   border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: var(--radius-md);
-  padding: 12px;
+  padding: 9px;
   color: var(--text-primary);
-  font-size: 14px;
+  font-size: 12px;
   outline: none;
   transition: var(--transition-smooth);
 }
 
-.input-drawer::placeholder, .textarea-drawer::placeholder {
+.input-drawer::placeholder,
+.textarea-drawer::placeholder {
   color: var(--text-muted);
 }
 
-.input-drawer:focus, .select-drawer:focus, .textarea-drawer:focus {
+.input-drawer:focus,
+.select-drawer:focus,
+.textarea-drawer:focus {
   border-color: rgba(59, 130, 246, 0.4);
   background: #ffffff;
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.05);
@@ -847,6 +892,7 @@ input, select, textarea, button {
   color: #1e40af;
   box-shadow: 0 4px 12px rgba(59, 130, 246, 0.12);
 }
+
 .priority-btn.active.btn-low::before {
   background: #2563eb;
   box-shadow: 0 0 6px rgba(37, 99, 235, 0.5);
@@ -858,6 +904,7 @@ input, select, textarea, button {
   color: #92400e;
   box-shadow: 0 4px 12px rgba(245, 158, 11, 0.12);
 }
+
 .priority-btn.active.btn-medium::before {
   background: #d97706;
   box-shadow: 0 0 6px rgba(217, 119, 6, 0.5);
@@ -869,6 +916,7 @@ input, select, textarea, button {
   color: #991b1b;
   box-shadow: 0 4px 12px rgba(239, 68, 68, 0.12);
 }
+
 .priority-btn.active.btn-high::before {
   background: #dc2626;
   box-shadow: 0 0 6px rgba(220, 38, 38, 0.5);
@@ -949,7 +997,7 @@ input, select, textarea, button {
 .steps-tab-btn.active {
   background: #ffffff;
   color: var(--text-primary);
-  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
 .steps-edit-container {
@@ -1250,17 +1298,37 @@ input, select, textarea, button {
 }
 
 /* Specific KPI Colors */
-.bg-blue-100 { background: rgba(59, 130, 246, 0.08); }
-.text-blue-600 { color: #3b82f6; }
+.bg-blue-100 {
+  background: rgba(59, 130, 246, 0.08);
+}
 
-.bg-yellow-100 { background: rgba(245, 158, 11, 0.08); }
-.text-yellow-600 { color: #d97706; }
+.text-blue-600 {
+  color: #3b82f6;
+}
 
-.bg-orange-100 { background: rgba(249, 115, 22, 0.08); }
-.text-orange-600 { color: #ea580c; }
+.bg-yellow-100 {
+  background: rgba(245, 158, 11, 0.08);
+}
 
-.bg-green-100 { background: rgba(16, 185, 129, 0.08); }
-.text-green-600 { color: #10b981; }
+.text-yellow-600 {
+  color: #d97706;
+}
+
+.bg-orange-100 {
+  background: rgba(249, 115, 22, 0.08);
+}
+
+.text-orange-600 {
+  color: #ea580c;
+}
+
+.bg-green-100 {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.text-green-600 {
+  color: #10b981;
+}
 
 .completion-title {
   display: flex;
@@ -1327,8 +1395,13 @@ input, select, textarea, button {
   border-radius: 50%;
 }
 
-.legend-dot.bg-blue { background: #3b82f6; }
-.legend-dot.bg-green { background: #10b981; }
+.legend-dot.bg-blue {
+  background: #3b82f6;
+}
+
+.legend-dot.bg-green {
+  background: #10b981;
+}
 
 .chart-wrapper {
   display: flex;
@@ -1375,9 +1448,20 @@ input, select, textarea, button {
   border-radius: 4px;
 }
 
-.priority-badge.p-high { background: var(--prio-high-bg); color: #ef4444; }
-.priority-badge.p-medium { background: var(--prio-medium-bg); color: #f59e0b; }
-.priority-badge.p-low { background: var(--prio-low-bg); color: #3b82f6; }
+.priority-badge.p-high {
+  background: var(--prio-high-bg);
+  color: #ef4444;
+}
+
+.priority-badge.p-medium {
+  background: var(--prio-medium-bg);
+  color: #f59e0b;
+}
+
+.priority-badge.p-low {
+  background: var(--prio-low-bg);
+  color: #3b82f6;
+}
 
 .priority-count {
   font-size: 11px;
@@ -1397,9 +1481,17 @@ input, select, textarea, button {
   border-radius: 3px;
 }
 
-.progress-bar-fill.bg-red { background: #ef4444; }
-.progress-bar-fill.bg-orange { background: #f59e0b; }
-.progress-bar-fill.bg-blue { background: #3b82f6; }
+.progress-bar-fill.bg-red {
+  background: #ef4444;
+}
+
+.progress-bar-fill.bg-orange {
+  background: #f59e0b;
+}
+
+.progress-bar-fill.bg-blue {
+  background: #3b82f6;
+}
 
 /* Category breakdown */
 .category-bars-list {
@@ -1455,6 +1547,7 @@ input, select, textarea, button {
   .kpi-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .dashboard-charts-row {
     grid-template-columns: 1fr;
   }
@@ -1497,6 +1590,7 @@ input, select, textarea, button {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
