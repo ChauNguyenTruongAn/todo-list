@@ -13,6 +13,10 @@
     "@dnd-kit/dom": "^0.4.0",
     "@dnd-kit/helpers": "^0.4.0",
     "@dnd-kit/react": "^0.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^1.16.0",
+    "pg": "^8.21.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },
